@@ -16,7 +16,7 @@
 
 ## 🚀 Sobre Mí
 
-Soy estudiante de **Ingeniería en Software** con una fuerte pasión por desarrollar soluciones **eficientes**, **escalables** y con un diseño limpio. Me especializo en el desarrollo web fullstack, utilizando tecnologías modernas y buenas prácticas de programación.
+Soy estudiante de **Ingeniería en Software** con una fuerte pasión por desarrollar soluciones **eficientes**, **escalables** y con un diseño limpio. Me especializo en el desarrollo web, utilizando tecnologías modernas y buenas prácticas de programación.
 
 ### 🎯 Actualmente enfocado en:
 - 🐍 **Python & Django**: Desarrollo de APIs robustas y aplicaciones web escalables
