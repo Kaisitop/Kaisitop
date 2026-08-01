@@ -18,11 +18,10 @@
 
 Soy **Ingeniero de Software** 🎓, enfocado en construir backends sólidos, APIs escalables y sistemas bien pensados desde la arquitectura hasta el detalle.
 
-- 🔭 Actualmente construyendo sistemas con **microservicios**, **NestJS** y **Django**
-- 🌱 Profundizando en arquitectura de software y bases de datos geoespaciales
+- 🔭 Trabajando con **NestJS**, **Django** y microservicios
+- 🌱 Profundizando en arquitectura de software y bases de datos
 - 💬 Hablemos de backend, APIs o buenas prácticas de desarrollo
-- ⚡ Me gusta el código limpio tanto como resolver problemas reales
-
+- ⚡ Me gusta escribir código limpio y que funcione bien
 <br>
 
 ## 🛠️ Tecnologías
