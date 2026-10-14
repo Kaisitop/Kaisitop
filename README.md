@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-A970FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jandinoc/)
 [![Gmail](https://img.shields.io/badge/Gmail-6236FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ignacioandino54@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=Kaisitop&color=a970ff&style=for-the-badge&label=Visitas)](https://github.com/Kaisitop)
+[![Visitas](https://hits.sh/github.com/Kaisitop.svg?style=for-the-badge&label=Visitas&color=a970ff)](https://github.com/Kaisitop)
 
 </div>
 
